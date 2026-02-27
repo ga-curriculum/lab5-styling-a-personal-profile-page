@@ -39,13 +39,7 @@ Before beginning this lab, ensure you have:
 
 ### **Setup Instructions**
 
-1. Create a new folder for the lab:
-
-   ```bash
-   mkdir lab5_profile_styling
-   cd lab5_profile_styling
-   ```
-
+1. Create a new folder for the lab called lab5_profile_styling and open it
 2. Create the starter files:
 
    * `index.html`
